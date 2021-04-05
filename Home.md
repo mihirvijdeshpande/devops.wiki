@@ -8,9 +8,10 @@ Defination :- The practice of Operations and development engineers participating
      * Front end                    * Network Admins
      * QA                           * Database admins
 
-Culture Automation Measurement and Sharing <- These are the core entities which are targeted to build the foundation of Good DevOps team build-up
+CALMS (Culture Automation Lean Measurement and Sharing) <- These are the core entities which are targeted to build the foundation of Good DevOps team build-up
 Culture needs a change from having distinct teams passing on the ball of responsibiliities over a wall creating a communication gap.
-Automation needs to get embedded into the gaps of human handled tasks to not loose time in ttranistions. 
+Automation needs to get embedded into the gaps of human handled tasks to not loose time in tranistions. 
+Leans needs to be applied to cutoff unneccessary/ dead / lossful parts of process.
 Measurement needs to be reevaluated as in what parameters are keeping track of progress.
 Sharing needs to have dedicated channel between teams with all possible feedback loops for alerts and making all teams aware of what one team is doing.
 
@@ -75,3 +76,32 @@ The management best practices that were observed to go well with DevOps implemen
 - reorganizing into independent cross functional teams, 
 - understanding the fears people have that are barriers to change, and helping them through it. 
 - And using lean agile processes to keep your effort focused on value creation. 
+
+
+### Building Blocks of DevOps
+* Agile : 
+Manifesto for Agile Software Development values more 
+  - Individuals and interactions over processes and tools
+  - Working software over comprehensive documentation
+  - Customer collaboration over contract negotiation
+  - Responding to change over following a plan
+Both sides are valued, just the left side is valued more than right side
+
+Its missing mention of Operations, the last part of software delivery pipeline where the infrastructure is built and the apps are deployed and maintained in production. May be that's why it was seen as a threat by Infrastructure side of the IT orgs. However, once operations is onboard to this extension of Agile it is quite promising with the involvement of LEAN practice.
+
+* LEAN : 
+Systematic process to eliminate waste in brief
+7 principle of LEAN
+   * Eliminate waste. : Muda (Work that absorbs resources but adds no value), Muri (Unreasonable work imposed on workers and machines), Mura (Work coming in unevely instead of a constant or a regular flow)
+   * Amplify Learning.
+   * Decide as late as possible
+   * Decide as fast as possible
+   * Empower the team.
+   * Build in integrity.
+   * See the whole.
+
+Similar to the just-in-time credo of lean manufacturing and aligned with the agile idea of being flexible, you try to move fast but delay decisions in enhanced feedback loops and group context. This works with keeping integrity in check while keeping an eye on the big picture.
+
+* ITIL, ITSM and SDLC : 
+ The tradional approach of IT service management that is defines the units of process starting from Planning, designing and upto maintainance and retirement. These are still import in DevOps being the block of units placed coupled with Agile and LEAN.
+
