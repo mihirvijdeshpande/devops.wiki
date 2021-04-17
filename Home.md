@@ -105,3 +105,18 @@ Similar to the just-in-time credo of lean manufacturing and aligned with the agi
 * ITIL, ITSM and SDLC : 
  The tradional approach of IT service management that is defines the units of process starting from Planning, designing and upto maintainance and retirement. These are still import in DevOps being the block of units placed coupled with Agile and LEAN.
 
+### Infrastructure Automation
+
+* IoC: Infrastructure as a Code
+ A completely programatic approach to 'codify' the infrastructure with automating tasks that shouldn't need human intervention and face chances of manual failure.
+ Just like a code has its script to perform the task its created to perform, Infrasture's template is created which has all levels of automation for all the components and the configuration needed to be performed.
+ In IoC thought process, we should be able to utilize tools that can make up a server bottom up from bare metal to conmpletely set for production in a totally programmable approach. It should also then allow modification as well deletion of components as well as the whole infrasture.
+
+* Configuration Management: 
+ - Provisioning : Making server ready for operation, including hardware, OS, system services, and network connectivity.
+ - Deployment : Automatically deploying and upgrading applications on a server.
+ - Orchestration : Performing coordinated operations across multiple systems.
+
+ Management of change control system for system configuration after initial provision; maintaining and upgrading the application and its dependencies.
+
+
