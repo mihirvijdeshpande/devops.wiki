@@ -1,8 +1,8 @@
 ## Some history...
 
 In early days of Software development there was workflow approach like 'Waterfall model' which were dependent on requirement gathering in the planning stage itself. There were very less capabilities to handle new change requests or feature requests if not no possibility.
-This was okay for its time, however, in current era millions of users affected by slightest issue, lack of features or bug fixes. This intensifies and makes the _Overhead of delay _,to make changes only after the initially agreed development is complete, to loose business on greater scales.
-This lead to rise of Agile and consequently gave birth to _DevOps _i.e. Agile Development and Agile Operations. 
+This was okay for its time, however, in current era millions of users affected by slightest issue, lack of features or bug fixes. This intensifies and makes the _Overhead of delay_ ,to make changes only after the initially agreed development is complete, to loose business on greater scales.
+This lead to rise of Agile and consequently gave birth to _DevOps_ i.e. Agile Development and Agile Operations. 
 
 DevOps in brief works on principles of Continuous Development, Continuous Integration along with Continuous Deployment. Which is commonly Known as **CICD Pipeline**
 
@@ -10,7 +10,8 @@ DevOps in brief works on principles of Continuous Development, Continuous Integr
 ### Continuous Integration
 _Automatically building and unit testing of entire application code Frequently; ideally on source code check-in._
 
-`The goal of continuous integration is to keep the software in a working state all the time ~ Jez Humble and Dave Farley, Contiuous Delivery`
+>The goal of continuous integration is to keep the software in a working state all the time 
+~ Jez Humble and Dave Farley, Contiuous Delivery
 
 * Best Practices : 
  1. All builds should pass the coffee test. Build should take less time than it takes to get a cup of coffee(≈ 5 mins). The longer it takes the more tasks are queued to wait.
@@ -55,10 +56,10 @@ _After testing of every change it is deployed to production._
   In BDD needs you to work with stakeholders who can describe the buisness functionality to be expected in code which then becomes the test base in a natural language descritors. 
   In ATDD it combines TDD and BDD introducing End user's perspective. Use cases are the basis of automated testing and testing is done continouosly until development is complete.
 
-`Dealing with slow tests 
+>Dealing with slow tests 
  - Use Non blocking tests in pipeline
  - Use time-scheduled testing
- - Use monitoring to accomplish some test goals`
+ - Use monitoring to accomplish some test goals
 
  5. Infrastructure Testing
   - 
