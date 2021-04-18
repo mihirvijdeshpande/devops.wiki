@@ -57,9 +57,9 @@ _After testing of every change it is deployed to production._
   In ATDD it combines TDD and BDD introducing End user's perspective. Use cases are the basis of automated testing and testing is done continouosly until development is complete.
 
 >Dealing with slow tests 
- - Use Non blocking tests in pipeline
- - Use time-scheduled testing
- - Use monitoring to accomplish some test goals
+> - Use Non blocking tests in pipeline
+> - Use time-scheduled testing
+> - Use monitoring to accomplish some test goals
 
  5. Infrastructure Testing
   - 
